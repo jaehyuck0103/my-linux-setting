@@ -37,7 +37,7 @@ if [ "$STEP" = "1" ]; then
 
     echo_title "Essential Utils"
     echo_and_run sudo apt install build-essential git openssh-server tmux cmake
-    echo_and_run sudo apt install libglfw3-dev libtbb-dev
+    echo_and_run sudo apt install libglfw3-dev libtbb-dev libvulkan-dev
     echo_and_run sudo apt install shfmt
     echo_and_run sudo apt install sshguard
 
